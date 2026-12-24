@@ -1,0 +1,4 @@
+tableau/
+raw/*.csv
+__pycache__/
+.venv/

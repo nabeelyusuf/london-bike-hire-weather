@@ -1,0 +1,807 @@
+station,starts
+"Waterloo Station 3, Waterloo",59753
+"Hyde Park Corner, Hyde Park",55427
+"Waterloo Station 1, Waterloo",45478
+"Argyle Street, Kings Cross",39786
+"Wormwood Street, Liverpool Street",38718
+"Albert Gate, Hyde Park",37250
+"Hop Exchange, The Borough",36698
+"Duke Street Hill, London Bridge",34982
+"Battersea Park Road, Nine Elms",34524
+"Black Lion Gate, Kensington Gardens",33339
+"Exhibition Road, Knightsbridge",32416
+"Brushfield Street, Liverpool Street",32197
+"Tooley Street, Bermondsey",32018
+"Soho Square, Soho",31708
+"Old Street Station, St. Luke's",30575
+"London Street, Paddington",30117
+"St. James's Square, St. James's",29541
+"Royal London Hospital, Whitechapel",28912
+"Allington Street, Victoria",28697
+"Warren Street Station, Euston",28546
+"Little Argyll Street, West End",28160
+"Queen Street 2, Bank",28090
+"Queen Street 1, Bank",27507
+"Westminster Pier, Westminster",26797
+"Battersea Power Station, Battersea Park",26444
+"Cheapside, Bank",25513
+"Imperial College, Knightsbridge",25426
+"Moorfields, Moorgate",24905
+"Baylis Road, Waterloo",24903
+"Islington Green, Angel",24732
+"Serpentine Car Park, Hyde Park",24697
+"Eastbourne Mews, Paddington",24671
+"Crosswall, Tower",24537
+"Finsbury Circus, Liverpool Street",24441
+"Bethnal Green Road, Shoreditch",24431
+"Craven Street, Strand",23717
+"Limerston Street, West Chelsea",23695
+"Fulham Broadway, Walham Green",23350
+"Strata, Elephant & Castle",22947
+"Eagle Wharf Road, Hoxton",22859
+"Derry Street, Kensington",22612
+"Malet Street, Bloomsbury",22561
+"Kennington Lane Rail Bridge, Vauxhall",22116
+"Storey's Gate, Westminster",22051
+"Moor Street, Soho",22037
+"Great Tower Street, Monument",22026
+"London Fields, Hackney Central",22021
+"Drury Lane, Covent Garden",21969
+"Whitehall Place, Strand",21793
+"Boston Place, Marylebone",21681
+"Chicheley Street, South Bank",21530
+"Newgate Street, St. Paul's",21484
+"Bayswater Road, Hyde Park",21407
+"Regent's Row, Haggerston",21382
+"Waterloo Station 2, Waterloo",21356
+"Ethelburga Estate, Battersea Park",21217
+"Blackfriars Station, St. Paul's",21080
+"Gas Holders, Battersea Park",20870
+"Braham Street, Aldgate",20752
+"Eccleston Place, Victoria",20678
+"Flood Street, Chelsea",20672
+"Vauxhall Cross, Vauxhall",20670
+"William IV Street, Strand",20247
+"Cleveland Way, Stepney",20215
+"Triangle Car Park, Hyde Park",20165
+"Tower Gardens, Tower",20134
+"Maplin Street, Mile End",20072
+"Holborn Circus, Holborn",20029
+"Wellington Street, Strand",19924
+"Green Park Station, Mayfair",19869
+"Lambeth Palace Road, Waterloo",19767
+"Warwick Row, Westminster",19303
+"South Kensington Station, South Kensington",19227
+"Wright's Lane, Kensington",19196
+"Nesham Street, Wapping",19143
+"Panton Street, West End",19115
+"Aldersgate Street, Barbican",19037
+"Strand, Strand",19003
+"Wellington Arch, Hyde Park",18998
+"Park Lane, Hyde Park",18986
+"Bath Street, St. Luke's",18906
+"Shoreditch High Street, Shoreditch",18887
+"Clapham Common Station, Clapham Common",18808
+"Old Quebec Street, Marylebone",18782
+"Good's Way, King's Cross",18717
+"Stepney Green Station, Stepney",18716
+"Park Road (Baker Street), The Regent's Park",18483
+"Queensway, Kensington Gardens",18188
+"Palace Gate, Kensington Gardens",18134
+"Queen's Gate, Kensington Gardens",18124
+"Falcon Road, Clapham Junction",18069
+"Finsbury Leisure Centre, St. Luke's",18057
+"Gloucester Road Station, South Kensington",18015
+"Walworth Square, Walworth",18002
+"Notting Hill Gate Station, Notting Hill",17917
+"Bramham Gardens, Earl's Court",17858
+"Flamborough Street, Limehouse",17820
+"Hampstead Road, Euston",17813
+"Bucknall Street, Covent Garden",17725
+"New Road 1, Whitechapel",17667
+"St Mary's Hospital, Paddington",17584
+"Westbridge Road, Battersea",17579
+"Wells Street, Fitzrovia",17537
+"Wardour Street, Soho",17521
+"Liverpool Road (N1 Centre), Angel",17361
+"Hatton Wall, Holborn",17338
+"Bonny Street, Camden Town",17080
+"Lancaster Gate, Bayswater",17045
+"Drayton Gardens, West Chelsea",16993
+"Curlew Street, Shad Thames",16980
+"Howland Street, Fitzrovia",16888
+"Aquatic Centre, Queen Elizabeth Olympic Park",16828
+"Riverlight North, Nine Elms",16811
+"Broadwick Street, Soho",16709
+"Endsleigh Gardens, Euston",16697
+"Guilford Street, Bloomsbury",16652
+"Bishop's Bridge Road West, Bayswater",16646
+"Central House, Aldgate",16640
+"Kennington Cross, Kennington",16546
+"Birkenhead Street, King's Cross",16546
+"Bunhill Row, Moorgate",16488
+"Alderney Street, Pimlico",16461
+"Greenland Road, Camden Town",16442
+"Howick Place, Westminster",16429
+"Pitfield Street North,Hoxton",16336
+"Taviton Street, Bloomsbury",16325
+"Leman Street, Aldgate",16282
+"Porchester Place, Paddington",16250
+"Jubilee Plaza, Canary Wharf",16204
+"Leonard Circus, Shoreditch",16183
+"Podium, Queen Elizabeth Olympic Park",16148
+"Snowsfields, London Bridge",16144
+"West Smithfield Rotunda, Farringdon",16052
+"Bermondsey Street, Bermondsey",16028
+"Castlehaven Road, Camden Town",16018
+"Red Lion Street, Holborn",15967
+"Dorset Square, Marylebone",15966
+"South Lambeth Road, Vauxhall",15948
+"Hammersmith Road, Hammersmith",15832
+"Sedding Street, Sloane Square",15747
+"Fanshaw Street, Hoxton",15717
+"Pritchard's Road, Bethnal Green",15680
+"Burgess Park Albany Road, Walworth",15649
+"Brunswick Square, Bloomsbury",15606
+"Ansell House, Stepney",15540
+"Montpelier Street, Knightsbridge",15453
+"Page Street, Westminster",15418
+"Canada Water Station, Rotherhithe",15378
+"Museum of London, Barbican",15282
+"Hinde Street, Marylebone",15253
+"British Museum, Bloomsbury",15194
+"Stratford Station, Stratford",15181
+"Hatton Garden, Holborn",15138
+"Queen Mary's, Mile End",15102
+"Elizabeth Bridge, Victoria",15045
+"Bonner Gate, Victoria Park",15032
+"Golden Square, Soho",15017
+"Queen's Circus, Battersea Park",14952
+"Coomer Place, West Kensington",14916
+"Monument Street, Monument",14906
+"Import Dock, Canary Wharf",14899
+"Doric Way, Somers Town",14896
+"Macclesfield Rd, St Lukes",14886
+"Wapping Lane, Wapping",14878
+"Maida Vale, Maida Vale",14832
+"Dock Street, Wapping",14799
+"Cranmer Road, Stockwell",14712
+"Southampton Street, Strand",14673
+"Natural History Museum, South Kensington",14664
+"Fournier Street, Whitechapel",14616
+"Devonshire Terrace, Bayswater",14615
+"Tate Modern, Bankside",14586
+"Bricklayers Arms, Borough",14577
+"Frith Street, Soho",14562
+"Bridge Avenue, Hammersmith",14553
+"Worship Street, Shoreditch",14541
+"Imperial Wharf Station, Sands End",14491
+"Upper Bank Street, Canary Wharf",14490
+"Binfield Road, Stockwell",14449
+"Southwark Station 2, Southwark",14333
+"Normand Park, West Kensington",14327
+"Russell Square Station, Bloomsbury",14314
+"Empire Square, The Borough",14282
+"Great Dover Street, The Borough",14249
+"Handyside Street, King's Cross",14217
+"Green Street, Mayfair",14202
+"Sun Street, Liverpool Street",14199
+"Emperor's Gate, South Kensington",14159
+"Palace Gardens Terrace, Notting Hill",14106
+"Clerkenwell Green, Clerkenwell",14015
+"Graham Street, Angel",13998
+"All Saints Church, Portobello",13971
+"George Row, Bermondsey",13873
+"Cadogan Gardens, Chelsea",13836
+"Tanner Street, Bermondsey",13806
+"North Audley Street, Mayfair",13794
+"Marylebone Lane, Marylebone",13777
+"Warwick Road, Olympia",13770
+"Sackville Street, Mayfair",13766
+"Bell Lane, Liverpool Street",13747
+"Parsons Green Station, Parsons Green",13686
+"Pall Mall East, West End",13664
+"Parson's Green, Parson's Green",13645
+"Foley Street, Fitzrovia",13644
+"Salmon Lane, Limehouse",13626
+"Hoxton Station, Hoxton",13590
+"Bank of England Museum, Bank",13581
+"St. George's Square, Pimlico",13570
+"Woodstock Grove, Shepherd's Bush",13540
+"Granby Street, Shoreditch",13533
+"New Inn Yard, Shoreditch",13496
+"Rampayne Street, Pimlico",13477
+"Northington Street, Holborn",13453
+"Sutton Street, Shadwell",13433
+"Ossulston Street, Somers Town",13415
+"Monier Road, Hackney Wick",13414
+"Goldsmith's Row, Haggerston",13393
+"Phillimore Gardens, Kensington",13390
+"High Holborn, Covent Garden",13342
+"St. John's Road, Clapham Junction",13329
+"Seville Street, Knightsbridge",13300
+"Westferry Circus, Canary Wharf",13272
+"Wenlock Road, Hoxton",13257
+"Baker Street, Marylebone",13245
+"Furze Green, Bow",13219
+"Southwick Street, Paddington",13180
+"Ackroyd Drive, Bow",13169
+"Simpson Street, Clapham Junction",13151
+"Godliman Street, St. Paul's",13116
+"Ilchester Gardens, Bayswater",13092
+"Gauden Road, Clapham",13059
+"Berry Street, Clerkenwell",13056
+"Store Street, Bloomsbury",12980
+"Sadlers Sports Centre, Finsbury",12976
+"Wren Street, Holborn",12956
+"Tysoe Street, Clerkenwell",12880
+"Queen Mother Sports Centre, Victoria",12877
+"Westferry DLR, Limehouse",12841
+"Shoreditch Park, Hoxton",12839
+"Gloucester Street, Pimlico",12839
+"Horseferry Road, Westminster",12821
+"Haggerston Road, Haggerston",12767
+"Grant Road East, Clapham Junction",12689
+"Queen Victoria Street, St. Paul's",12668
+"Gloucester Road (North), Kensington",12664
+"Tower Wharf, Bermondsey",12640
+"Queen's Gate (North), Kensington",12518
+"Penywern Road, Earl's Court",12495
+"Broadcasting House, Marylebone",12493
+"Pott Street, Bethnal Green",12450
+"Windsor Terrace, Hoxton",12447
+"Vicarage Crescent, Battersea",12407
+"Lindfield Street, Poplar",12382
+"Blackfriars Road, Southwark",12346
+"Bolsover Street, Fitzrovia",12339
+"Barons Court Station, West Kensington",12313
+"Stephendale Road, Sands End",12298
+"Shadwell Station, Shadwell",12277
+"Belgrave Road, Victoria",12248
+"Hampton Street, Walworth",12246
+"Bankside Mix, Bankside",12237
+"New Fetter Lane, Holborn",12229
+"Belvedere Road 1, South Bank",12219
+"LMU Commercial Road, Whitechapel",12206
+"Ram Street, Wandsworth",12168
+"Chapel Place, Marylebone",12157
+"Crawford Street, Marylebone",12144
+"Crimscott Street, Bermondsey",12134
+"South Wharf Road, Paddington",12123
+"Percy Street, Bloomsbury",12087
+"Warwick Square, Pimlico",12078
+"Ferndale Road, Brixton",12069
+"Bermondsey Station, Bermondsey",12063
+"Vereker Road, West Kensington",12038
+"Ravenscourt Park Station, Hammersmith",12012
+"Old Brompton Road, South Kensington",11992
+"Portland Place, Marylebone",11983
+"Bell Street, Marylebone",11947
+"George Street, Marylebone",11932
+"Seymour Place, Marylebone",11910
+"Harcourt Terrace, West Brompton",11894
+"Dunston Road, Haggerston",11889
+"Bow Church Station, Bow",11888
+"Tavistock Street, Covent Garden",11884
+"Abbey Orchard Street, Westminster",11840
+"Halford Road, West Kensington",11816
+"Christian Street, Whitechapel",11813
+"Queen's Gate (South), South Kensington",11778
+"BBC White City, White City",11746
+"Lollard Street, Vauxhall",11737
+"Columbia Road, Shoreditch",11719
+"Battersea Church Road, Battersea",11694
+"Regency Street, Westminster",11689
+"New Kent Road, The Borough",11686
+"Trebovir Road, Earl's Court",11674
+"Buckingham Gate, Westminster",11666
+"Beaumont Street, Marylebone",11666
+"Crisp Road, Hammersmith",11652
+"Baldwin Street, St. Luke's",11649
+"St. Mary Axe, Aldgate",11631
+"Sloane Avenue, Knightsbridge",11623
+"Doddington Grove, Kennington",11618
+"Cartwright Gardens, Bloomsbury",11609
+"Burdett Road, Mile End",11607
+"Queen's Gate (Central), South Kensington",11595
+"York Way, Kings Cross",11591
+"Warwick Avenue Station, Maida Vale",11578
+"Albert Square, Stockwell",11560
+"Globe Town Market, Bethnal Green",11555
+"Sea Containers, South Bank",11550
+"Albert Bridge Road, Battersea Park",11531
+"Murray Grove, Hoxton",11512
+"Waterloo Place, St. James's",11501
+"Charing Cross Hospital, Hammersmith",11497
+"New Cavendish Street, Marylebone",11496
+"Vauxhall Street, Vauxhall",11488
+"Gaywood  Street, Elephant & Castle",11483
+"Smith Square, Westminster",11474
+"Great Russell Street, Bloomsbury",11412
+"Watney Street, Shadwell",11405
+"Union Street, The Borough",11399
+"Tachbrook Street, Victoria",11376
+"Kensington Church Street, Kensington",11367
+"Exhibition Road Museums 1, South Kensington",11358
+"Bevington Road West, North Kensington",11356
+"Paddington Street, Marylebone",11351
+"Holy Trinity Brompton, Knightsbridge",11345
+"Barbican Centre, Barbican",11336
+"Ada Street, Hackney Central",11294
+"Webber Street, Southwark",11287
+"Norton Folgate, Liverpool Street",11274
+"Mile End Park Leisure Centre, Mile End",11272
+"Pitfield Street Central, Hoxton",11270
+"Aintree Street, Fulham",11267
+"Abingdon Green, Westminster",11250
+"Grosvenor Square, Mayfair",11244
+"Caldwell Street, Stockwell",11238
+"Lincoln's Inn Fields, Holborn",11229
+"St. Luke's Church, Chelsea",11222
+"Greyhound Road, Hammersmith",11202
+"Albert Gardens, Stepney",11164
+"Lambeth North Station, Waterloo",11151
+"Kingsway Southbound, Strand",11143
+"York Hall, Bethnal Green",11102
+"Erin Close, Walham Green",11082
+"Ontario Street, Elephant & Castle",11061
+"Gower Place, Euston",11056
+"Charles II Street, West End",11048
+"Hereford Road, Bayswater",10994
+"Houndsditch, Aldgate",10943
+"Somerset House, Strand",10942
+"Brandon Street, Walworth",10939
+"Stamford Street, South Bank",10911
+"St. Bride Street, Holborn",10887
+"St. John's Wood Road, St. John's Wood",10825
+"Twig Folly Bridge, Mile End",10813
+"Philpot Street, Whitechapel",10793
+"Clifton Road, Maida Vale",10779
+"Lexham Gardens, Kensington",10775
+"Wellington Row, Bethnal Green",10754
+"East Village, Queen Elizabeth Olympic Park",10714
+"Old Montague Street, Whitechapel",10704
+"Temple Gardens, Temple",10701
+"Durant Street, Bethnal Green",10692
+"Courland Grove, Wandsworth Road",10687
+"Finsbury Square, Moorgate",10671
+"Devons Road, Bow",10654
+"Bow Road Station, Bow",10646
+"Tavistock Place, Bloomsbury",10600
+"Long Lane, Bermondsey",10580
+"De Vere Gardens, Kensington",10566
+"Ashley Place, Victoria",10563
+"World's End Place, West Chelsea",10532
+"Pont Street, Knightsbridge",10529
+"Beryl Road, Hammersmith",10524
+"The Vale, Chelsea",10507
+"Theobald's Road, Holborn",10500
+"Golden Lane, Barbican",10477
+"Kennington Road Post Office, Oval",10475
+"Vincent Street, Pimlico",10474
+"Harriet Street, Knightsbridge",10468
+"Knaresborough Place, Earl's Court",10415
+"Prince Consort Road, Knightsbridge",10407
+"Finlay Street, Fulham",10405
+"Victoria Park Road, Hackney Central",10364
+"Albany Street, The Regent's Park",10349
+"City Road, Angel",10344
+"Hibbert Street, Battersea",10336
+"Southampton Place, Holborn",10332
+"Manresa Road, Chelsea",10313
+"Kennington Road, Vauxhall",10298
+"Northumberland Avenue, Strand",10293
+"Brick Lane Market, Shoreditch",10249
+"St. Peter's Terrace, Fulham",10206
+"Austin Road, Battersea Park",10178
+"Clapham South, Clapham South",10108
+"Turquoise Island, Notting Hill",10087
+"Bethnal Green Garden, Bethnal Green",10081
+"Sardinia Street, Holborn",10075
+"Harrowby Street, Marylebone",10059
+"Normandy Road, Stockwell",10033
+"Lower Marsh, Waterloo",10025
+"Phene Street, Chelsea",9970
+"Jewry Street, Aldgate",9925
+"North Wharf Road, Paddington",9913
+"Cephas Street, Bethnal Green",9913
+"Great Titchfield Street, Fitzrovia",9908
+"Westbourne Grove, Bayswater",9900
+"Aston Street, Stepney",9891
+"Elgin Avenue, Maida Hill",9882
+"Chepstow Villas, Notting Hill",9859
+"Exhibition Road Museums 2, South Kensington",9852
+"Claverton Street, Pimlico",9839
+"Commercial Street, Shoreditch",9828
+"Frampton Street, Paddington",9819
+"Tallis Street, Temple",9817
+"Breams Buildings, Holborn",9794
+"Watney Market, Stepney",9781
+"Grove End Road, St. John's Wood",9780
+"Hertford Road, De Beauvoir Town",9776
+"Ebury Bridge, Pimlico",9756
+"Copper Box Arena, Queen Elizabeth Olympic Park",9747
+"Cadogan Close, Victoria Park",9726
+"Borough Road, Elephant & Castle",9695
+"Bourne Street, Belgravia",9692
+"Black Prince Road, Vauxhall",9690
+"Gascoyne Road, Victoria Park",9676
+"Reardon Street, Wapping",9668
+"Millbank Tower, Pimlico",9666
+"Ashley Crescent, Battersea",9662
+"East Road, Hoxton",9650
+"Clapham Common North Side, Clapham Common",9646
+"Westfield Ariel Way, White City",9641
+"Collingham Gardens, Earl's Court",9639
+"Cheshire Street, Bethnal Green",9620
+"Euston Square Gardens, Euston",9618
+"Surrey Lane, Battersea",9612
+"Hewison Street, Old Ford",9599
+"Milroy Walk, South Bank",9583
+"Portman Square, Marylebone",9577
+"Selby Street, Whitechapel",9548
+"St. George Street, Mayfair",9533
+"Harrington Square 1, Camden Town",9530
+"Fashion Street, Whitechapel",9523
+"Prince Albert Road, The Regent's Park",9511
+"Hartington Road, Stockwell",9505
+"Sail Street, Vauxhall",9502
+"Swan Street, The Borough",9490
+"Dorothy Road, Clapham Junction",9472
+"Ford Road, Old Ford",9465
+"Borough High Street, The Borough",9446
+"Westfield Library Corner, Shepherd's Bush",9433
+"Falkirk Street, Hoxton",9411
+"Lansdowne Drive, Hackney Central",9393
+"Royal Avenue 2, Chelsea",9346
+"Hortensia Road, West Brompton",9344
+"Sopwith Way, Battersea Park",9339
+"Lansdowne Road, Ladbroke Grove",9330
+"William Morris Way, Sands End",9285
+"Harford Street, Mile End",9256
+"Walnut Tree Walk, Vauxhall",9207
+"Sandilands Road, Walham Green",9162
+"Great Suffolk Street, The Borough",9159
+"Jubilee Street, Stepney",9149
+"Coram Street, Bloomsbury",9136
+"Cloudesley Road, Angel",9126
+"St. Martin's Street, West End",9100
+"Driffield Road, Old Ford",9091
+"Chesilton Road, Fulham",9089
+"Bedford Way, Bloomsbury",9077
+"Charlotte Street, Fitzrovia",9075
+"Ormonde Gate, Chelsea",9074
+"Humbolt Road, Fulham",9060
+"Bancroft Road, Bethnal Green",9058
+"Blythe Road, Olympia",9057
+"Fire Brigade Pier, Vauxhall",9049
+"Fisherman's Walk West, Canary Wharf",9039
+"Saltoun Road, Brixton",9037
+"Guildhouse Street, Victoria",9029
+"Saunders Ness Road, Cubitt Town",9018
+"Nutford Place, Marylebone",9009
+"Harris Academy, Bermondsey",8965
+"St. Katharine's Way, Tower",8952
+"Tyers Gate, Bermondsey",8895
+"Wellington Road, St. John's Wood",8879
+"Scala Street, Fitzrovia",8832
+"Kennington Station, Kennington",8828
+"Royal College Street, Camden Town",8817
+"Shepherd's Bush Road North, Shepherd's Bush",8810
+"Newton Street, Covent Garden",8777
+"Belvedere Road 2, South Bank",8773
+"Bishop's Avenue, Fulham",8767
+"Rochester Row, Westminster",8763
+"Farringdon Lane, Clerkenwell",8736
+"Smugglers Way, Wandsworth",8729
+"Ampton Street, Clerkenwell",8691
+"Palissy Street, Shoreditch",8677
+"Butler Place, Westminster",8672
+"Lambeth Road, Vauxhall",8653
+"The Blue, Bermondsey",8620
+"Blenheim Crescent, Ladbroke Grove",8618
+"Great Percy Street, Clerkenwell",8605
+"Arundel Street, Temple",8598
+"West Cromwell Road, Earl's Court",8591
+"New Globe Walk, Bankside",8578
+"Lightermans Road, Millwall",8570
+"Southerton Road, Hammersmith",8550
+"Mile End Stadium, Mile End",8536
+"Kensington Gore, Knightsbridge",8526
+"Richmond Way, Shepherd's Bush",8498
+"Rotherhithe Roundabout, Rotherhithe",8483
+"Orbel Street, Battersea",8477
+"Kennington Oval, Oval",8444
+"Gunmakers Lane, Old Ford",8437
+"Victoria & Albert Museum, South Kensington",8436
+"Bury Place, Holborn",8424
+"Timber Lodge, Queen Elizabeth Olympic Park",8413
+"Little Brook Green, Brook Green",8393
+"Hermitage Court, Wapping",8370
+"Lavington Street, Bankside",8363
+"Putney Pier, Wandsworth",8355
+"Eversholt Street, Camden Town",8333
+"Wandsworth Town Station, Wandsworth",8291
+"Houghton Street, Strand",8280
+"Sumner Place, South Kensington",8279
+"George Place Mews, Marylebone",8274
+"Curzon Street, Mayfair",8254
+"St. John's Wood Church, The Regent's Park",8245
+"Alfreda Street, Battersea Park",8242
+"Stainsby Road, Poplar",8235
+"Roscoe Street, St. Luke's",8221
+"Longford Street, The Regent's Park",8209
+"Aylward Street, Stepney",8209
+"Pennington Street, Wapping",8200
+"Gloucester Road (Central), South Kensington",8191
+"Goswell Road (City Uni), Finsbury",8191
+"Usk Road, Clapham Junction",8181
+"Albert Embankment, Vauxhall",8167
+"Kensington Olympia Station, Olympia",8157
+"Snow Hill, Farringdon",8145
+"Farringdon Street, Holborn",8144
+"Gloucester Terrace, Bayswater",8104
+"Carnegie Street, King's Cross",8097
+"Chelsea Green, Chelsea",8090
+"Cadogan Place, Knightsbridge",8084
+"Embankment (Savoy), Strand",8081
+"Star Road, West Kensington",8077
+"Margery Street, Clerkenwell",8074
+"Waterloo Road, South Bank",8061
+"Garnet Street, Shadwell",8051
+"Chelsea Bridge, Pimlico",8024
+"Silverthorne Road, Battersea",8020
+"Percival Street, Finsbury",8006
+"Euston Road, Euston",7996
+"Fore Street, Guildhall",7994
+"Claremont Square, Angel",7968
+"Rodney Road, Walworth",7955
+"Rectory Square, Stepney",7947
+"Lee Valley VeloPark, Queen Elizabeth Olympic Park",7929
+"Prince of Wales Drive, Battersea Park",7927
+"Union Grove, Wandsworth Road",7884
+"Crabtree Lane, Fulham",7874
+"Stonecutter Street, Holborn",7812
+"Woodstock Street, Mayfair",7810
+"Cotton Garden Estate, Kennington",7746
+"Shouldham Street, Marylebone",7721
+"Aberdeen Place, St. John's Wood",7717
+"Fulham Park Road, Fulham",7709
+"Gwendwr Road, West Kensington",7661
+"Ashmole Estate, Oval",7658
+"St. John Street, Finsbury",7655
+"Grosvenor Road, Pimlico",7638
+"Michael Road, Walham Green",7622
+"Kings Gate House, Westminster",7611
+"Mostyn Grove, Bow",7608
+"Red Lion Square, Holborn",7584
+"Archbishop's Park, Waterloo",7562
+"Rathbone Street, Fitzrovia",7553
+"Whiston Road, Haggerston",7535
+"Cleveland Gardens, Bayswater",7526
+"Dickens Square, Borough",7484
+"Lower Thames Street, Monument",7464
+"St. Chad's Street, King's Cross",7439
+"Osiers Road, Wandsworth",7409
+"Finsbury Library, Finsbury",7398
+"Sidney Road, Stockwell",7388
+"Antill Road, Mile End",7386
+"Park Street, Bankside",7381
+"Denyer Street, Knightsbridge",7377
+"Pembridge Villas, Notting Hill",7376
+"South Park, Sands End",7370
+"Sheepcote Lane, Battersea",7355
+"South Parade, Chelsea",7353
+"Bromley High Street, Bow",7349
+"Clinton Road, Mile End",7338
+"Everington Street, Fulham",7330
+"Cromer Street, Bloomsbury",7330
+"Sugden Road, Clapham",7297
+"Christopher Street, Liverpool Street",7287
+"Gloucester Avenue, Camden Town",7279
+"Nevern Place, Earl's Court",7258
+"Westminster University, Marylebone",7258
+"Bruton Street, Mayfair",7256
+"Pancras Road, King's Cross",7244
+"Teversham Lane, Stockwell",7234
+"Hardwick Street, Clerkenwell",7222
+"Albert Street, Camden Town",7208
+"Portugal Street, Holborn",7202
+"Northdown Street, King's Cross",7193
+"Imperial Road, Sands End",7189
+"King Edward Street, St Pauls",7188
+"Thorndike Close, West Chelsea",7187
+"West Kensington Station, West Kensington",7180
+"Wandsworth Rd, Isley Court, Wandsworth Road",7167
+"Fore Street Avenue, Guildhall",7165
+"Rainville Road, Hammersmith",7145
+"Danvers Street, West Chelsea",7118
+"Finnis Street, Bethnal Green",7114
+"Princes Square, Bayswater",7097
+"Argyll Road, Kensington",7093
+"LSBU (Borough Road), Elephant & Castle",7061
+"The Tennis Courts, The Regent's Park",7038
+"Poured Lines, Bankside",7011
+"Harper Road, The Borough",6990
+"Upcerne Road, West Chelsea",6988
+"River Street, Clerkenwell",6967
+"Westbourne Green, Westbourne",6957
+"Knightsbridge, Hyde Park",6942
+"Carey Street, Holborn",6920
+"Clifton Street, Shoreditch",6857
+"Hansard Mews, Holland Park",6842
+"Concert Hall Approach, South Bank",6831
+"Stanley Grove, Battersea",6768
+"St. Mark's Road, North Kensington",6765
+"Chrisp Street Market, Poplar",6709
+"Shoreditch Court, Haggerston",6706
+"Victory Place, Walworth",6704
+"Thurtle Road, Haggerston",6685
+"Hoxton Street, Hoxton",6684
+"Blythe Road West, Shepherd's Bush",6677
+"Clarkson Street, Bethnal Green",6637
+"Drummond Street, Euston",6613
+"Clarence Walk, Stockwell",6604
+"Abingdon Villas, Kensington",6587
+"Queensbridge Road, Haggerston",6536
+"Wapping High Street, Wapping",6530
+"Jubilee Crescent, Cubitt Town",6496
+"Putney Bridge Station, Fulham",6444
+"Canton Street, Poplar",6375
+"Belgrave Square, Belgravia",6372
+"Broadley Terrace, Marylebone",6345
+"Preston's Road, Cubitt Town",6338
+"Charlotte Terrace, Angel",6314
+"Royal Avenue 1, Chelsea",6300
+"Arlington Road, Camden Town",6258
+"Clifford Street, Mayfair",6253
+"Lots Road, West Chelsea",6237
+"The Guildhall, Guildhall",6236
+"Park Lane, Mayfair",6224
+"Penfold Street, Marylebone",6155
+"Edgware Road Station, Marylebone",6140
+"Calshot Street, King's Cross",6119
+"Westbourne Park Road, Portobello",6097
+"Vauxhall Bridge, Pimlico",6095
+"Charlbert Street, St. John's Wood",6095
+"Southwark Street, Bankside",6044
+"New Spring Gardens Walk, Vauxhall",6005
+"Wood Street, Guildhall",5999
+"Hawley Crescent, Camden Town",5997
+"Wendon Street, Old Ford",5987
+"Mallory Street, Marylebone",5885
+"East India DLR, Blackwall",5880
+"Neville Gill Close, Wandsworth",5873
+"Felsham Road, Putney",5872
+"Princedale Road, Holland Park",5842
+"South Audley Street, Mayfair",5819
+"Holland Park, Kensington",5816
+"Vicarage Gate, Kensington",5800
+"Disraeli Road, Putney",5775
+"Eel Brook Common, Walham Green",5774
+"Camley Street, Camden Town",5758
+"London Zoo Car Park, The Regent's Park",5753
+"Irene Road, Parsons Green",5747
+"Sancroft Street, Vauxhall",5747
+"New North Road 2, Hoxton",5718
+"Alpha Grove, Millwall",5678
+"London Zoo,  The Regent's Park",5672
+"Vauxhall Walk, Vauxhall",5666
+"Farm Street, Mayfair",5644
+"Millennium Hotel, Mayfair",5622
+"Stanhope Gate, Mayfair",5620
+"Grafton Street, Mayfair",5604
+"Bishop's Bridge Road East, Bayswater",5594
+"Russell Gardens, Olympia",5577
+"South Bermondsey Station, Bermondsey",5567
+"Waterloo Bridge, South Bank",5515
+"Lisson Grove, St. John's Wood",5497
+"Cleaver Street, Kennington",5494
+"Clarges Street, Mayfair",5448
+"Merchant Street, Bow",5441
+"Old Ford Road, Bethnal Green",5434
+"Vincent Square, Westminster",5433
+"Pindar Street, Liverpool Street",5396
+"Grenfell Road, Avondale",5251
+"Hollybush Gardens, Bethnal Green",5245
+"Risinghill Street, Angel",5236
+"Eaton Square (South), Belgravia",5204
+"Addison Road, Holland Park",5180
+"Riverlight South, Nine Elms",5159
+"Brook Green South, Brook Green",5105
+"Naval Row, Blackwall",5101
+"Limburg Road, Clapham Junction",5095
+"Torrens Street, Angel",5078
+"All Saints' Road, Portobello",5041
+"Geraldine Street, Elephant & Castle",5001
+"Greenberry Street, St.John's Wood",4981
+"Upper Richmond Road, Putney",4955
+"Greycoat Street, Westminster",4912
+"Fawcett Close, Battersea",4909
+"Culvert Road, Battersea",4906
+"Plough Terrace, Clapham Junction",4905
+"St Martins Close, Camden Town",4894
+"Spindrift Avenue, Millwall",4893
+"Campden Hill Road, Notting Hill",4869
+"Ranelagh Gardens, Fulham",4712
+"Clapham Road, Lingham Street, Stockwell",4696
+"Marloes Road, Kensington",4687
+"Southern Grove, Bow",4679
+"Victoria Rise, Clapham Common",4650
+"Kingsway, Covent Garden",4633
+"Buxton Street 1, Shoreditch",4596
+"Wynne Road, Stockwell",4489
+"Grosvenor Crescent, Belgravia",4452
+"Crinan Street, King's Cross",4425
+"Clements Road, Bermondsey",4411
+"Clarendon Road, Avondale",4410
+"Elysium Place, Fulham",4333
+"Kensington Town Hall, Kensington",4322
+"Aberfeldy Street, Poplar",4301
+"Langdon Park, Poplar",4295
+"The Metropolitan, Portobello",4294
+"Holden Street, Battersea",4228
+"Stewart's Road, Wandsworth Road",4226
+"Manbre Road, Hammersmith",4202
+"Lancaster Drive, Blackwall",4166
+"St John's Crescent, Brixton",4148
+"Eaton Square, Belgravia",4147
+"Lord's, St. John's Wood",4078
+"St. John's Park, Cubitt Town",4074
+"Rifle Place, Avondale",4065
+"Queensdale Road, Shepherd's Bush",4064
+"Colombo Street, Southwark",4044
+"Paddington Green, Paddington",4033
+"Heath Road, Battersea",4026
+"East Ferry Road, Cubitt Town",3965
+"Ilchester Place, Kensington",3950
+"Alma Road, Wandsworth",3916
+"Newby Place, Poplar",3874
+"Napier Avenue, Millwall",3865
+"Putney Rail Station, Putney",3837
+"Westfield Southern Terrace,Shepherd's Bush",3742
+"Walmer Road, Avondale",3737
+"Abbotsbury Road, Holland Park",3734
+"Montserrat Road, Putney",3714
+"Peterborough Road, Sands End",3707
+"Broomhouse Lane, Parsons Green",3703
+"Cantrell Road, Bow",3672
+"Belford House, Haggerston",3603
+"Adeline Place, Bloomsbury",3596
+"St. Pancras Way, Camden Town",3592
+"Freston Road, Avondale",3570
+"Here East North, Queen Elizabeth Olympic Park",3544
+"Killick Street, King's Cross",3518
+"Here East South, Queen Elizabeth Olympic Park",3432
+"Nantes Close, Wandsworth",3318
+"Putney Bridge Road, East Putney",3166
+"Malmesbury Road, Bow",3116
+"Lansdowne Walk, Ladbroke Grove",3110
+"Hurlingham Park, Parsons Green",3032
+"Stebondale Street, Cubitt Town",3019
+"Millharbour, Millwall",3016
+"Orsett Terrace, Bayswater",3003
+"King Edward Walk, Waterloo",2908
+"Chadwell Street, Angel",2872
+"Evesham Street, Avondale",2829
+"St. Mary & St. Michael Church, Stepney",2780
+"Westminster Bridge Road, Elephant & Castle",2747
+"Ingrave Street, Clapham Junction",2715
+"Ladbroke Grove Central, Ladbroke Grove",2703
+"Spanish Road, Clapham Junction",2690
+"Mexfield Road, East Putney",2646
+"Santos Road, Wandsworth",2626
+"Morie Street, Wandsworth",2390
+"Esmond Street, Putney",2388
+"Oxford Road, Putney",2379
+"Northfields, Wandsworth",2362
+"South Quay East, Canary Wharf",2314
+"Mudchute DLR, Cubitt Town",2313
+"Spencer Park, Wandsworth Common",2224
+"Colet Gardens, Hammersmith",2205
+"Upper Grosvenor Street, Mayfair",2161
+"Teviot Street, Poplar",2129
+"Heron Quays DLR, Canary Wharf",1981
+"Agar Grove, Camden Town",1955
+"Sirdar Road, Avondale",1539
+"Orchard Place, Blackwall Tunnel",577

@@ -1,0 +1,99 @@
+{
+ "total_hires": 9087000,
+ "avg_daily": 24895.890410958906,
+ "working_day_avg": 27002.940476190477,
+ "weekend_avg": 20196.982300884956,
+ "peak_day": "2025-09-09",
+ "peak_hires": 45784,
+ "peak_temp": 19.8,
+ "peak_rain": 0.3,
+ "low_day": "2025-12-26",
+ "low_hires": 6549,
+ "ebike_share": 0.1873021899416749,
+ "avg_mins": 17.99066602865082,
+ "summer_avg": 27819.67391304348,
+ "winter_avg": 18859.555555555555,
+ "wd_8am": 3272.6,
+ "wd_17": 2936.2,
+ "wd_18": 2760.4,
+ "wd_peak_hour": 8,
+ "we_peak_hour": 13,
+ "coef": {
+  "const": 19635.4,
+  "dow_Tue": 2478.9,
+  "dow_Wed": 2447.8,
+  "dow_Thu": 2504.1,
+  "dow_Fri": -657.8,
+  "dow_Sat": -4034.8,
+  "dow_Sun": -6463.3,
+  "bank_holiday": -6204.3,
+  "christmas": -10079.3,
+  "tube_strike": 13336.3,
+  "temp_max_c": 437.9,
+  "rain_mm": -498.0
+ },
+ "r2": 0.8375650721401255,
+ "r2_noweather": 0.49928669271792525,
+ "r2_train": 0.8485088431486661,
+ "mape_model": 8.395370852309522,
+ "mape_naive": 13.803390927312536,
+ "test_bias": -737.7640461457864,
+ "test_days": 61,
+ "train_days": 303,
+ "wet_vs_dry_pct": -0.2410536046162709,
+ "stations": 806,
+ "period": "1 Jun 2025 - 31 May 2026",
+ "cleaning": {
+  "raw_rows": 9093044,
+  "bad_start_date": 0,
+  "outside_period": 3,
+  "duplicate_journey_id": 0,
+  "missing_station": 184,
+  "duration_le_0": 0,
+  "duration_over_24h": 5857,
+  "clean_rows": 9087000,
+  "distinct_routes": 460667,
+  "round_trips": 301466,
+  "distinct_schemas": 3
+ },
+ "am_cost": -1777.870794633643,
+ "am_cost_pct": -0.25341714478682315,
+ "am_reg_wet": -1693.7729379788727,
+ "r2_am": 0.6592056712609904,
+ "n_wet_mornings": 17,
+ "n_working_mornings": 240,
+ "rest_gap": -2158.2000589709564,
+ "rest_gap_pct": -0.10265814532662444,
+ "events": {
+  "strike_avg": 41626.25,
+  "sep_norm": 28849.222222222223,
+  "strike_days": [
+   {
+    "date": "2025-09-08",
+    "hires": 41170
+   },
+   {
+    "date": "2025-09-09",
+    "hires": 45784
+   },
+   {
+    "date": "2025-09-10",
+    "hires": 37511
+   },
+   {
+    "date": "2025-09-11",
+    "hires": 42040
+   }
+  ],
+  "hottest_day": "2026-05-26",
+  "hottest_temp": 34.5,
+  "hottest_hires": 32288,
+  "xmas_hires": 15043,
+  "wettest_day": "2025-07-31",
+  "wettest_mm": 26.7,
+  "wettest_hires": 26443,
+  "wettest_weekday": "Thursday",
+  "outage_day": "2025-08-05",
+  "outage_hires": 188
+ }
+}

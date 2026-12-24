@@ -1,0 +1,20 @@
+{
+ "log": {
+  "raw_rows": 9093044,
+  "bad_start_date": 0,
+  "outside_period": 3,
+  "duplicate_journey_id": 0,
+  "missing_station": 184,
+  "duration_le_0": 0,
+  "duration_over_24h": 5857,
+  "clean_rows": 9087000,
+  "distinct_routes": 460667,
+  "round_trips": 301466,
+  "distinct_schemas": 3
+ },
+ "schemas": [
+  "[\"Number\", \"Start date\", \"Start station number\", \"Start station\", \"End date\", \"End station number\", \"End station\", \"Bike number\", \"Bike model\", \"Total duration\", \"Total duration (ms)\"]",
+  "[\"Number\", \"Start date\", \"Start station\", \"Start station number\", \"End date\", \"End station\", \"End station number\", \"Bike number\", \"Bike model\", \"Total duration\", \"Total duration (ms)\"]",
+  "[\"Number\", \"Start date\", \"Start station number\", \"End date\", \"End station\", \"End station number\", \"Start station\", \"Bike number\", \"Bike model\", \"Total duration\", \"Total duration (ms)\"]"
+ ]
+}
